@@ -1,0 +1,27 @@
+:: StoryTitle
+projeto gamificação
+
+
+:: StoryData
+{
+  "ifid": "E17F8D7F-D452-408A-A69B-6CDAFA624C13",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "inicio",
+  "zoom": 1
+}
+
+
+:: Passagem sem Título 1 {"position":"1050,100","size":"100,100"}
+
+
+
+:: inicio {"position":"650,175","size":"100,100"}
+utilizador abre a app e faz login
+< >
+[[[parte 2->parte 2]]](input-box:"=XX=")
+<btn type="button"> button</btn>
+
+
+:: parte 2 {"position":"850,175","size":"100,100"}
+
